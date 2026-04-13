@@ -1,0 +1,8 @@
+langchain-community
+fastapi
+uvicorn 
+python-dotenv
+faiss-cpu
+langchain-groq
+langgraph
+pydantic
